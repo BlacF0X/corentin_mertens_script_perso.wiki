@@ -1,12 +1,14 @@
-## programme : --> [main.py](https://github.com/BlacF0X/corentin_mertens_script_perso/blob/main/main.py)
+## Programme : --> [main.py](https://github.com/BlacF0X/corentin_mertens_script_perso/blob/main/main.py)
 
-## tests     : --> [test.py](https://github.com/BlacF0X/corentin_mertens_script_perso/blob/main/test.py)
+## Tests     : --> [test.py](https://github.com/BlacF0X/corentin_mertens_script_perso/blob/main/test.py)
 
-## cahier des charges : --> [CDC](https://github.com/BlacF0X/corentin_mertens_script_perso/wiki/Cahier-des-charges)
+## Cahier des charges : --> [CDC](https://github.com/BlacF0X/corentin_mertens_script_perso/wiki/Cahier-des-charges)
 
-## raport IA : --> [rapport](https://github.com/BlacF0X/corentin_mertens_script_perso/wiki/Cahier-des-charges)
+## Raport IA : --> [rapport](https://github.com/BlacF0X/corentin_mertens_script_perso/wiki/Cahier-des-charges)
 
 ## Linter  : --> [Linter](https://github.com/BlacF0X/corentin_mertens_script_perso/wiki/IDE-avec-un-Linter)
+
+## vidéo Démo : --> [vidéo](https://youtu.be/LSzxV4GnoYE)
 
 ## Preuve du fonctionnement et du coverage de + de 60% de main.py
 
